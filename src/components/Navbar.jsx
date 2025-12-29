@@ -1,19 +1,23 @@
 import { Link } from "react-router-dom";
+import logo from "../assets/logo.png";
 
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <Link to="/" className="flex items-center gap-2">
-          <div className="h-9 w-9 rounded-xl bg-white/10 ring-1 ring-white/10" />
-          <div className="leading-tight">
-            <div className="text-sm font-semibold tracking-wide">
-              DataInsights
-            </div>
-            <div className="text-xs text-slate-300">Academy</div>
-          </div>
+        {/* Left: Logo + Title */}
+        <Link to="/" className="flex items-center gap-3">
+          <img
+            src={logo}
+            alt="DataInsights Academy"
+            className="h-9 w-auto object-contain"
+          />
+          <span className="text-lg font-semibold tracking-wide">
+            DataInsights <span className="text-slate-400">Academy</span>
+          </span>
         </Link>
 
+        {/* Right: Navigation */}
         <nav className="flex items-center gap-3">
           <a
             href="#curriculum"

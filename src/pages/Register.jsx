@@ -11,6 +11,7 @@ export default function Register() {
     level: "Beginner",
     goal: "Data Science / ML",
     timezone: "IST",
+    batchDate: "2026-01-19",
     notes: "",
   });
 
@@ -153,6 +154,29 @@ export default function Register() {
               onChange={onChange}
               options={["IST", "EST"]}
             />
+            <Select
+              label="Batch Date"
+              name="batchDate"
+              value={form.batchDate}
+              onChange={onChange}
+              options={["2026-01-19"]}
+            />
+            {/* <div>
+              <label className="text-sm text-slate-300">Batch Date</label>
+              <select
+                name="batchDate" // ✅ must be exactly batchDate
+                value={form.batchDate} // ✅ must bind to form.batchDate
+                onChange={onChange} // ✅ must use your generic handler
+                className="mt-2 w-full rounded-2xl border border-white/10 bg-slate-950/60 p-3 text-sm outline-none focus:border-white/20"
+              >
+                <option value="2026-01-19">
+                  Jan 19, 2026 (Weekdays • IST/EST)
+                </option>
+                <option value="2026-02-26">
+                  Feb 26, 2026 (Weekdays • IST/EST)
+                </option>
+              </select>
+            </div> */}
           </div>
 
           <div className="mt-4">

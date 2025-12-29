@@ -49,10 +49,7 @@ export default function Sections() {
         <div className="mt-6 grid gap-4 md:grid-cols-3">
           <Info title="Mode" value="Live online + recordings" />
           <Info title="Batch" value="Weekdays (IST + EST friendly)" />
-          <Info
-            title="Timing"
-            value="IST 9:00–10:30 PM / EST 10:30 AM–12:00 PM"
-          />
+          <Info title="Timing" value="IST 7:00–8:00 AM / EST 8:30 PM–9:30 PM" />
         </div>
       </section>
 

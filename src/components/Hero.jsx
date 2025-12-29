@@ -73,7 +73,7 @@ export default function Hero() {
           <Stat
             icon={<Clock className="h-4 w-4" />}
             title="Timing"
-            value="IST 9:00–10:30 PM / EST 10:30 AM–12:00 PM"
+            value="IST 7:00–8:00 AM / EST 8:30 PM–9:30 PM"
           />
           <Stat
             icon={<IndianRupee className="h-4 w-4" />}
